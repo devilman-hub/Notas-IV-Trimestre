@@ -1,0 +1,171 @@
+
+Condicionales: Tomar decisiones en el flujo del programa.
+
+if: evalúa una condición y se ejecuta si esta es verdadera.
+else: se ejecuta cuando la condición del if no se cumple.
+elif: evalúa condiciones adicionales de forma secuencial.
+
+Operadores Lógicos:
+
+and: todas las condiciones deben cumplirse.
+or: al menos una condición debe cumplirse.
+not: invierte el valor lógico de la condición.
+in: comprueba si un valor está dentro de una colección.
+
+comparaciones encadenadas; 0 < edad < 100.
+
+-------------------------------------------------------------
+
+Bucles: Repetir acciones de forma controlada. 
+Permiten repetir un bloque de código múltiples veces.
+
+While: repite un bloque de código mientras se cumpla una condición.
+- se utiliza cuando no sabe cuántas repeticiones serán necesarias.
+
+- es importante asegurarse de que la condición cambie dentro del bucle para evitar bucles infinitos.
+
+
+For: itera sobre elementos de una secuencia (lista, cadena, rango, etc).
+- la función range() se usa para generar secuencias numéricas.
+
+Instrucciones dentro de los Bucles.
+
+- break: sale inmediatamente del bucle.
+- continue: salta a la siguiente iteración sin ejecutar el resto de código.
+- else: se ejecuta al terminar el bucle si no se usó break.
+
+
+---------------------------- CONDICIONALES --------------------------------
+
+
+
+¿CUÁNDO SE APLICA "IF"?
+
+- cuando contenga un número igual a 0.
+- cuando reciba una colección de elementos vacía (string "", dupla [], tupla (), conjunto set() o diccionario{}).
+- cuando reciba tipo de dato "none" usado para declarar una variable sin ningún valor.  
+- cuando el resultado de la expresión sea "false" ----- Por ejemplo, operadores relaciones 0 > 1 ----- operadores lógicos (True or False) ----- o con el operador in; que comprueba si un elemento está en una colección: 0 in (1, 2).
+
+LA SENTENCIA IF PUEDE VENIR ACOMPAÑADA DE LA SENTENCIA "ELSE"
+
+- permite ejecutar otro bloque de código si la expresión es "False".
+ 
+FUSIÓN DE ELSE E IF = ELIF
+
+- sirve para hacer condiciones encadenadas.
+- sino se cumple "if" se comprueba el "else".
+
+
+EJEMPLO DE IF, ELSE, ELIF.
+
+nota = float(input("Introduzca su nota: ")) ---------- If y Else.
+if nota < 5:
+print("Estás desaprobado; F.")
+else: 
+print("Estás aprobado; ¡Felicidades!")
+
+-----------------------------------------
+
+nota = float(input("Introduzca su nota: ")) ----------- Elif.
+if 0 <= nota and nota < 5:
+print("Estás desaprobado; F)
+elif 5 <= nota and nota < 7:
+print("Aprobado")
+elif 7 <= nota and nota < 9:
+print("Notable")
+elif 9 <= nota and nota <= 10:
+print("Sobresaliente")
+else:
+print("Nota fuera de rango")
+
+------------------------------------------
+
+EJEMPLO DE BUCLE WHILE.
+
+Evaluación la expresión, si la expresión es "True" se ejecuta el código. Una vez termine, vuelve a evaluar la expresión y si el resultado es "True" ejecuta de nuevo el bloque de código. Se repite el bucle hasta que el resultado sea "False".
+
+contador = 0
+while contador != 0:
+contador = contador - 1
+print("El contenido de contador es", contador) ----- (!= ; Distinto qué).
+
+
+------------------------------------------
+
+EJEMPO DE BUCLE FOR.
+
+Itera sobre una colección de elementos.
+- Puede recorrer elemento a elemento, ejecutando un mismo bloque de código por cada uno de ellos.
+for iterador (variable que tomará el valor del elemento actual) seguido de la palabra in, la colección y dos puntos:
+
+lista = list((2, 1, 0))
+tupla = tuple((2, 1, 0))
+conjunto = set((2, 1, 0))
+diccionario = dict(((2, "Dos"), (1, "Uno), (0, "")))
+
+for iterador in [1, 2, 3]:
+print(iterador)
+
+for iterador in lista, tupla, conjunto, diccionario:
+print(iterador)
+
+----- Diccionario solo recorre claves. -----
+----- si se quiere recorre valores, se usa el método "values():". quedaría así: (for iterador in diccionario.values():). -----
+----- si se requiere recorrer los pares de los elementos clave, valor, se usará el método "items():", que devolverá una tupla con cada par de elementos. -----
+
+FORMA DE USAR EL FOR PARA RECORRER COLECCIONES.
+
+lista = ["Vamos", "a", "acceder", "a", "esta", "lista", "por", "índices"]
+
+for indice in range(len(lista)): 
+print("Índice:", indice, "Elemento:", lista[indice]) 
+
+----- En esta lista, se usa la función integrada "len" para obtener el número de elementos. -----
+----- Y la función integrada "range" para obtener una secuencia de índices. -----
+----- En el bloque del código podríamos acceder a los elementos de la lista por índices. -----
+
+
+---------------------------------------------
+
+BREAK y CONTINUE.
+
+
+WHILE y FOR son BUCLES que ejecutan un bloque de código repetidamente.
+
+En este bloque de código podemos usar dos sentencias muy importantes: BREAK y CONTINUE.
+BREAK: permite detener el bucle y salir de él, aunque la expresión sea "True".
+CONTINUE: permite terminar la iteración aunque no haya llegado al final y seguir con la siguiente iteración.
+
+for numero in range(5):
+if numero == 3:
+print(numero)
+
+for numero in range(5):
+if numero == 3:
+break
+print(numero)
+
+for numero in range(5):
+if numero == 3:
+continue
+print(numero)
+
+WHILE y FOR se pueden combinar con ELSE, sin funcionar de la misma manera.
+
+- ELSE siempre se ejecuta cuando el bucle termina.
+-- else no se ejecutará si el bucle termina por la sentencia (break). Se sale de manera forzada del bucle con esa sentencia y else no se ejecuta.
+
+intentos = 3
+while intentos > 0:
+if input(">>> Escriba la contraseña: ") == "Juanes":
+print("¡Contraseña correcta!")
+break
+intentos = intentos - 1
+print("¡Contraseña incorrecta!")
+else:
+print("Se te acabaron los intentos :(")
+
+
+
+
+

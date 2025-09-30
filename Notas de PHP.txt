@@ -1,0 +1,28 @@
+
+
+
+Modelo -----> Usuario.php -----> Usuario.
+
+
+
+Controlador -----> UsuarioController.php
+-----> AdminController.php
+
+
+
+Config -----> Conexión.php
+-----> Test.php
+
+
+
+
+-----> Crear_Admin.php 
+
+
+
+------> Crear Login, Perfil y Registro en HTML x CSS. 
+
+
+Eso va dentro del View.
+
+

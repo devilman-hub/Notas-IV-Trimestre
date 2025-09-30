@@ -1,0 +1,11 @@
+{
+  "vocab_size": 1000,
+  "max_length": 20,
+  "num_classes": 2,
+  "train_accuracy": 1.0,
+  "val_accuracy ": 1.0,
+  "classes": [
+    "credenciales_invalidas",
+    "descarga_carnet"
+  ]
+}

@@ -1,0 +1,118 @@
+
+¿Qué es una SESSION en PHP?
+¿Cuál es la Sintaxis?
+Ejemplo de una SESSION
+
+
+
+
+1. Una sesión es una forma de almacenar información (variables).
+
+Las variables de sesión almacenan información del usuario para su uso en varias páginas (EX: nombre de usuario, color favorito), de forma predeterminada. Las variables de sesión se mantienen hasta que el usuario cierra el navegador.
+
+
+2. session_start();
+
+Se establecen con la variable: $_SESSION.
+
+3. EJEMPLOS.
+
+
+
+//Iniciar una sesión PHP.
+
+<?php
+
+ $_SESSION["color fav"] = "black";
+ $_SESSION["animal fav"] = "cat";
+ echo "Session variables are set.";
+
+?>
+
+
+
+//Obtener valores de variables de sesión PHP. Primera forma de mostrar todos los valores de las variables.
+
+<?php
+session_start();
+?>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+
+echo "Favorite color is " . $_SESSION["favcolor"] . ".<br>";
+echo "Favorite animal is " . $_SESSION["favanimal"] . ".";
+
+?>
+
+</body>
+</html>
+
+
+//Otra forma de mostrar todos los valores de las variables de sesión.
+
+
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+print_r($_SESSION);
+?>
+
+</html>
+</body>
+
+
+
+//MODIFICAR UNA VARIABLE DE SESIÓN PHP.
+
+<?php
+session_start();
+?>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+
+$_SESSION["favcolor"] = "yellow";
+print_r($_SESSION);
+?>
+
+</body>
+</html>
+
+
+//DESTRUIR UNA SESIÓN EN PHP.
+
+
+Eliminar todas las variables de sesión globales:
+
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<?php
+session_unset();
+
+
+session_destroy();
+
+
+?>
+
+
+</body>
+</html>

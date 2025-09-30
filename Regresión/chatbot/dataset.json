@@ -1,0 +1,21 @@
+{
+    "intents": [
+
+        {
+
+            "tag": "planeta",
+            "patters": [
+                "¿Qué nombre le pondrías a un planeta nuevo?",
+                "¿Cómo le asignarías si existiera un planeta nuevo?",
+                "¿Qué nombre consideras bonito para un planeta?",
+                "¿Cuál nombre le colocarías a un planeta nuevo?",
+                "¿Cómo llamarías a un nuevo planeta?"
+            ]
+
+
+        }
+
+    ]
+
+    
+}

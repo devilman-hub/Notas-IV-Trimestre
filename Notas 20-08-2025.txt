@@ -1,0 +1,23 @@
+
+
+
+
+Polimorfismo: Diferentes clases usen métodos con el mismo nombre, pero con comportamientos distintos.
+
+403: Solicitud recibida pero acceso restringido.
+
+500: el servidor encuentra una inesperada condición, impidiendo cumplir la solicitud.
+
+400: Error de cliente.
+
+409: 
+
+Axis 0 = Filas.
+Axis 1 = Columnas.
+Axis = Para agrandar el valor.
+
+Un solo número = ninguna dimensión.
+
+Closterización: 
+
+Transpuesta: 

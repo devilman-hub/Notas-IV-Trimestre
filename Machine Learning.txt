@@ -1,0 +1,6 @@
+
+
+importar numpy para generar array.
+import la librería.
+Alpha = opacidad.
+legend = false.

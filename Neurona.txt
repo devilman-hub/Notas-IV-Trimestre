@@ -1,0 +1,13 @@
+
+
+
+
+Extensiones para el Visual con Python.
+
+
+1. pip install tensorflow
+2. pip install numpy matplotlib
+3.
+
+Enseñarle valores y con esos valores, decirle qué quiere que haga.
+

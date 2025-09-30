@@ -1,0 +1,19 @@
+Nota Martes 05-08 sobre Hooks.
+
+
+Hooks - Modificación a los Componentes de Clase.
+
+- Permiten usar funciones avanzadas como useState.
+
+- useState permite crear y actualizar valores que cambian.
+
+- useState funciona con variable donde se guarda el valor que se cambia y la función que se usa para cambiar el valor.
+
+- useEffect es para cargar cosas o hacer peticiones. Sirve para ejecutar código adicional cuando se ejecuta la página.
+
+([]) - array.
+
+setData (Función que modifica la variable (Data)).
+
+useState - Manejo de datos.
+useEffect - Manejo de APIS.

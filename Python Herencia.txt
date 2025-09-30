@@ -1,0 +1,51 @@
+
+
+
+
+Herencia 
+
+
+- Clase hereda atributos y métodos de otra.
+- Reutiliza código.
+
+
+Concepto Herencia
+
+- Clase hija (subclase) hereda atributos y métodos de una clase padre (superclase).
+- Creación de jerarquías y evitar duplicar código.
+
+def = definir o declarar.
+init = inicializador o constructor (método) q se usa para crear nuevo objeto de la clase para iniciar sus atributos con valor porporcionado.
+self = es como una copia de un objeto que se puede usar y modificar sin afectar a otras instancias.
+super() = es una función, permite invocar métodos de la clase padre. sirve para redefinir el constructor (_init_) o extender métodos.
+
+
+MRO (Método de Resolución de Orden) -- Herencia Múltiple = una clase hereda más de una clase padre.
+
+
+Método Heredado y Sobreescritura = subclases heredan métodos de clase Padre, pueden redefinirlos (override) para modificar su comportamiento.
+
+
+
+Polimorfismo
+
+Diferentes clases hijas implementen el mismo método con comportamientos distintos.
+
+
+Clase abstracta y Método abstracto 
+
+se define clase abstracta usando módulo abc. una clase abstracta no puede instanciarse directamente y puede contener métodos abstractos que deben ser implementados en las subclases. 
+
+
+Mixins
+
+clases diseñadas para dar funciones adicionales con Herencia Múltiple, pero no tienen sentido por sí mmismas. Se nombran terminando en 'Mixin'.
+
+isinstance()  e  issubclass();
+
+permite verificar relaciones de herencia con funciones integradas.
+
+isinstance(obj, Clase) --> TRUE si Obj es instancia de Clase o no de una clase.
+issubclasss() --> TRUE si Sub es subclase de Clase.
+
+

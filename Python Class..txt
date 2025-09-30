@@ -1,0 +1,67 @@
+Python Class.
+
+- Tiene prompt, donde inicia todo.
+
+- print.
+
+Tipos de datos.
+
+- Numéricos: Int, Float.
+- Texto: Char-String.
+- Boolean: T-F.
+- Complejos.
+
+Contenedor se define a partir del contenido.
+
+- numero='n' + 'n'
+print(numero)
+print(type(numero))
+
+--------------------------------------------
+
+if numero==3:
+    print("ok")
+    
+elif numero==5:
+    print("okok")
+
+else:
+    print("no ok")
+
+
+--------------------------------------------
+
+numero=input("Writte your number: ")
+
+if numero=='3':
+    print("ok")
+    
+elif numero=='5':
+    print("okok")
+
+else:
+    print("no ok")
+
+--------------------------------------------
+
+funciones se llaman así (def)
+Python funciona con funciones.
+
+def suma(numero1, numero2):
+    resultado=numero1+numero2
+    return resultado
+
+numero1=int (input("Writte your number: "))
+numero2=int (input("Writte your number: "))
+res=suma(numero1, numero2)
+print(res)
+
+--------------------------------------------
+
+Python trabaja con Listas, Tuplas.
+
+#Listas
+nombres=["María", "Pedro", "Ana", "Juan", "León", "Inés"]
+print(type(nombres))
+print(nombres[-1:])
+

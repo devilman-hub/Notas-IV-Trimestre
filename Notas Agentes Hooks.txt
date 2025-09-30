@@ -1,0 +1,11 @@
+
+Nodos de Entrada: 
+Nodos de Acción: Realizan tareas específicas (GET, POST) 
+Nodos control de Flujo: condicionales (if, else if, else y swtich).
+Nodos de Datos:
+Nodos de Autentificación: 
+
+1. Nodo de Inicio: Trigger.
+2. Schedule.
+3. Nodo de Acción: Http Request.
+4. Nodo de Control de Datos: Set.
